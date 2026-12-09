@@ -6,7 +6,7 @@ export const profile = {
   // Lo que va entre *asteriscos* se resalta con animación.
   intro: 'Trabajo con *Vue, Node y TypeScript* en una empresa del sector inmobiliario. Hago desde pantallas hasta *pagos SEPA*, y últimamente también IA: un *agente de voz* que atiende llamadas y un asistente con *RAG* que estoy terminando.', 
   email: 'merlina.ormeno@gmail.com', 
-  github: 'https://github.com/MerlinaDowgaluk', 
+  github: 'https://github.com/merlinaormeno', 
   linkedin: 'https://www.linkedin.com/in/merlina-ormeno', 
   cv: './Merlina_Ormeno_CV.pdf'
 }
