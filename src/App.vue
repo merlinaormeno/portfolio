@@ -137,7 +137,7 @@ const year = new Date().getFullYear()
           <div class="card-head" @click="toggle(c.id)">
             <p class="card-top">
               <span class="folio">Nº {{ String(idx + 1).padStart(3, '0') }}</span>
-              <span class="stamp" :class="{ wip: c.status !== 'En producción' }">{{ c.status }}</span>
+              <span v-if="c.status !== 'En producción'" class="stamp wip">{{ c.status }}</span>
             </p>
             <p class="tag">{{ c.tag }}</p>
             <h3>{{ c.name }}</h3>
