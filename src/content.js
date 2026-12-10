@@ -14,7 +14,7 @@ export const profile = {
 // El "ticket" del inicio: se imprime línea a línea.
 export const receipt = [
   { item: 'Aplicaciones full stack', value: '✓' },
-  { item: 'Agentes de voz con IA', value: '~2.600/mes' },
+  { item: 'Agente de voz con IA', value: '~2.600/mes' },
   { item: 'Sistemas RAG', value: '✓' },
   { item: 'APIs e integraciones', value: '✓' },
   { item: 'Bases de datos', value: '✓' },
