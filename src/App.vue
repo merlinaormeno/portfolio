@@ -1,6 +1,6 @@
 <script setup>
 import { ref, nextTick, onMounted, onBeforeUnmount } from 'vue'
-import { profile, does, receipt, receiptTotal, techAI, tech, about, projects, path } from './content.js'
+import { profile, receipt, receiptTotal, techAI, tech, about, projects, path } from './content.js'
 
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches
 
@@ -102,9 +102,6 @@ const year = new Date().getFullYear()
             <mark v-if="p.mark" :style="{ '--d': 0.9 + i * 0.12 + 's' }">{{ p.text }}</mark><template v-else>{{ p.text }}</template>
           </template>
         </p>
-        <ul class="does">
-          <li v-for="(d, i) in does" :key="d" :style="{ '--i': i }">{{ d }}</li>
-        </ul>
         <p class="tech"><span class="ai">{{ techAI.join(' · ') }}</span><br>{{ tech.join(' · ') }}</p>
         <p class="links">
           <a class="btn" :href="profile.cv" download>Descargar CV</a>

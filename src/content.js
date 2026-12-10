@@ -1,10 +1,10 @@
 
 export const profile = {
   name: 'Merlina',
-  role: 'Full Stack Developer · IA aplicada (LLMs, RAG, agentes de voz)',
+  role: 'Full Stack Developer · IA',
   location: 'Barcelona',
   // Lo que va entre *asteriscos* se resalta con animación.
-  intro: 'Soy desarrolladora full stack especializada en *IA aplicada*. Construyo aplicaciones completas, del frontend a la base de datos, y les añado inteligencia artificial donde de verdad ahorra trabajo.',
+  intro: 'Desarrolladora full stack *especializada en IA*. Desarrollo aplicaciones completas: frontend, backend y bases de datos, integraciones con APIs y agentes con IA.',
   email: 'merlina.ormeno@gmail.com', 
   github: 'https://github.com/merlinaormeno', 
   linkedin: 'https://www.linkedin.com/in/merlina-ormeno', 
@@ -13,21 +13,19 @@ export const profile = {
 
 // El "ticket" del inicio: se imprime línea a línea.
 export const receipt = [
-  { item: 'Agente de voz', value: '~2.600/mes' },
-  { item: 'RAG (MRR)', value: '0,34 → 0,47' },
-  { item: 'Vue · Node · TypeScript', value: '✓' },
-  { item: 'Pagos SEPA + Holded', value: '✓' },
-  { item: 'Contable (Argentina)', value: '✓' }
+  { item: 'Aplicaciones full stack', value: '✓' },
+  { item: 'Agentes de voz con IA', value: '~2.600/mes' },
+  { item: 'Sistemas RAG', value: '✓' },
+  { item: 'APIs e integraciones', value: '✓' },
+  { item: 'Bases de datos', value: '✓' },
+  { item: 'Automatización', value: '✓' }
 ]
-// Lo que hago, en general (debajo de la presentación).
-export const does = ['Aplicaciones web full stack', 'Sistemas RAG', 'Agentes de voz con IA', 'APIs e integraciones', 'Bases de datos', 'Automatización de procesos']
-
 export const receiptTotal = 'Full stack + IA'
 
 // Tecnologías: línea gris en el inicio. Las aplicaciones integradas (Holded, Witei...) van en cada proyecto.
-// Primero lo de IA. Claude API se añade cuando esté probada en el RAG.
-export const techAI = ['LLMs', 'RAG', 'Embeddings', 'Búsqueda híbrida', 'Function calling', 'Prompt engineering', 'Evaluación (MRR)', 'Vapi', 'Qdrant']
-export const tech = ['TypeScript', 'JavaScript', 'Python', 'SQL', 'Vue', 'React', 'Vuetify', 'Node.js', 'Express', 'FastAPI', 'ZeroMQ', 'MySQL', 'MongoDB', 'Redis', 'Docker', 'AWS', 'Git']
+// Pocas y conocidas: el detalle (Vapi, Qdrant, MRR...) está en cada proyecto. Claude API, cuando esté probada.
+export const techAI = ['LLMs', 'RAG', 'Embeddings', 'Function calling', 'Prompt engineering']
+export const tech = ['TypeScript', 'JavaScript', 'Python', 'SQL', 'Vue', 'React', 'Node.js', 'FastAPI', 'MySQL', 'MongoDB', 'Redis', 'Docker', 'AWS', 'Git']
 
 export const about = [
   'Estudié contabilidad y trabajé de contable en Argentina antes de dedicarme a programar. Me sigue sirviendo: entiendo qué es un mayor, una remesa o un recibo pendiente, y eso me ahorra muchas idas y vueltas con administración.',
